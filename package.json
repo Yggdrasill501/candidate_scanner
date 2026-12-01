@@ -32,11 +32,11 @@
     "pipeline": "pnpm --filter @repo/pipeline pipeline"
   },
   "devDependencies": {
-    "@neon/config": "^1.9.3",
+    "@neon/config": "^1.14.8",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
-    "prettier": "^3.9.9",
+    "eslint-config-next": "16.4.6",
+    "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "turbo": "^2.11.10"
+    "turbo": "^2.11.13"
   }
 }
