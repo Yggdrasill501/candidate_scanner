@@ -15,8 +15,8 @@
     "codegen": "kysely-codegen --dialect postgres --env-file ../../.env --out-file src/schema.ts"
   },
   "dependencies": {
-    "@vercel/functions": "^3.10.3",
-    "kysely": "^0.29.7",
+    "@vercel/functions": "^3.12.0",
+    "kysely": "^0.29.9",
     "pg": "^8.23.1"
   },
   "devDependencies": {
