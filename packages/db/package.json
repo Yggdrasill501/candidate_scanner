@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@vercel/functions": "^3.10.3",
-    "kysely": "^0.29.7",
+    "kysely": "^0.29.10",
     "pg": "^8.23.1"
   },
   "devDependencies": {

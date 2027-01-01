@@ -10,11 +10,11 @@
   "dependencies": {
     "@repo/db": "workspace:*",
     "exceljs": "^4.4.0",
-    "fflate": "^0.8.3"
+    "fflate": "^0.8.4"
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.18",
     "typescript": "catalog:"
   }
 }
